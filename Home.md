@@ -9,7 +9,9 @@ https://www.youtube.com/watch?v=BMNrFENZ4Rw&list=PL22UXqXsyq0em3CfoSMRfNwWblRM_A
 # Amount of target users
 Statistic show that approximately 5% people have such problems. 
 There are no one such russian language application/trainer for this ability yet. Russian speaking population is about 160 million people. So the count of potential users is about 12 million people.
-Mandatory. Analysis of alternative internal solutions. Can the business needs be served by any of the existing Internal Apps without/with extending its scope?
+Mandatory. Analysis of alternative internal solutions. Can the business needs be served by any of the existing Internal 
+
+# Apps without/with extending its scope
 There are several foreign applications in this area 
 http://musicalauditorytraining.com/
 https://advancedbrain.com/
@@ -17,7 +19,8 @@ https://www.scilearn.com/products
 ( https://www.fastfword.com/razvitie-rechi
 https://neuroinnovations.ru  - as a FFW providers in Russia)
 which are rather expensive and there are no russian language modules.  
-Mandatory. Analysis of alternative 3rd party solutions. Can the business needs be served by any of the solutions on the market?
+
+# Analysis of alternative 3rd party solutions. Can the business needs be served by any of the solutions on the market
 This foreign application can be useful for russian auditory in not speech exercises. But speech exercises are very important part of such trainings.
 Comparison analysis of the most valuable alternatives: PROs, CONs, schedule, costs (including TOC), risks.
 prototype -  like portal www.uchi.ru 
